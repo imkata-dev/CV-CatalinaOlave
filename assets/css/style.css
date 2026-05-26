@@ -1,0 +1,137 @@
+:root {
+    --primary-color: #4f46e5;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --bg-tags: #f1f5f9;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-dark);
+    background-color: #fafafa;
+    scroll-behavior: smooth;
+}
+/* NAV */
+.nav-link {
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* HEADER */
+.hero-section {
+    background: radial-gradient(circle at top right, #f8fafc 0%, #f1f5f9 100%) !important;
+}
+
+.fw-extrabold {
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.03em;
+}
+
+.info-links a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.info-links a:hover {
+    text-decoration: underline !important;
+}
+
+i {
+    color: var(--primary-color);
+    padding-right: 7px;
+}
+
+/* TITULOS */
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #0f172a;
+    margin-bottom: 1.25rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+/* SUBRAYADO BAJO LOS TITULOS */
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 35px;
+    height: 3px;
+    background-color: var(--primary-color);
+    border-radius: 2px;
+}
+
+.card-custom {
+    background: #ffffff;
+    padding: 1.75rem;
+    border-radius: 12px;
+    border: 1px solid #d3d3d3;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+/* TAGS HABILIDADES TECNICAS */
+.tech-tags span {
+    background-color: var(--bg-tags);
+    color: #334155;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s ease;
+}
+
+.tech-tags span:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-color: var(--primary-color);
+    transform: translateY(-1px);
+}
+
+/* DOMINIO DIGITAL */
+.list-custom {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.list-custom li {
+    position: relative;
+    padding-left: 1.25rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.list-custom li::before {
+    content: "•";
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.2rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+/* EDUCACIÓN */
+.education-item {
+    border-left: 2px solid #e2e8f0;
+    padding-left: 1rem;
+}
